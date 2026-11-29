@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script:wght@400..700&family=Isometra&display=swap');
+
+:root { 
+  --gold:#ffbf00; 
+  --gold-dark:#e6ac00; 
+  --cream:#faf0e6; 
+  --ink:#171717; }
+
+* { 
+  margin:0; 
+  padding:0; 
+  box-sizing:border-box; 
+}
+html { 
+  scroll-behavior:smooth; 
+}
+
+body { 
+  font-family:Arial, Helvetica, sans-serif; 
+  color:#fff; 
+  background:#171717; 
+}
+
+a {
+  color:inherit; 
+}
+
+.site-header {
+  position:relative; 
+  z-index:5; 
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between;
+  gap:24px; 
+  width:100%; 
+  min-height:100px; 
+  padding:14px 4%;
+  background:rgba(255,255,255,.09); 
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+
+.brand { 
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+  text-decoration:none; 
+  flex-shrink:0; 
+}
+
+.brand img { 
+  width:55px; 
+  height:55px; 
+  object-fit:contain; 
+}
+
+.brand-name { 
+  display:flex; 
+  flex-direction:column; 
+  color:var(--gold); 
+  font-family:"Isometra", Georgia, serif; 
+  line-height:1; 
+  text-align:center; 
+}
+
+.brand-name strong { 
+  font-size:29px; 
+}
+
+.brand-name span {
+   font-size:19px; 
+  }
+
+.brand-type { 
+  color:var(--cream); 
+  font-family:"Black Ops One", system-ui; 
+  font-size:17px; margin-left:-4px; 
+}
+
+.navigation { 
+  display:flex; 
+  align-items:center; 
+  justify-content:flex-end; 
+  gap:clamp(10px,1.5vw,22px); 
+}
+
+.navigation a { 
+  text-transform:uppercase; 
+  font-size:12px; 
+  font-weight:700; 
+  text-decoration:none; 
+  white-space:nowrap; 
+  transition:color .2s, background .2s; 
+}
+
+.navigation a:hover { 
+  color:var(--gold); 
+}
+
+.navigation .nav-cta { 
+  background:var(--gold); 
+  color:#111; 
+  padding:13px 15px; 
+  border-radius:4px; 
+}
+.navigation .nav-cta:hover { 
+  background:var(--gold-dark); 
+  color:#111; 
+}
+
+.nav-toggle, .nav-button { 
+  display:none; 
+}
+.page-banner {
+  min-height:260px; 
+  display:flex; 
+  flex-direction:column; 
+  align-items:center; 
+  justify-content:center; 
+  text-align:center;
+  padding:40px 20px; 
+  background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.78)),
+  url('./images/Footer\ or\ promotional\ background.jpg') center/cover no-repeat;
+}
+.page-banner h1 { 
+  font-family:"Dancing Script",cursive;
+  font-size:clamp(42px,6vw,64px); 
+  color:var(--gold); 
+}
+.page-banner p { 
+  margin-top:12px; 
+  color:var(--cream); 
+}
+.section { 
+  padding:65px 5%; 
+}
+.section-heading { 
+  text-align:center; 
+  margin:0 auto 35px; 
+  max-width:720px; 
+}
+.eyebrow { 
+  color:var(--gold); 
+  text-transform:uppercase; 
+  letter-spacing:2px; 
+  font-weight:700; 
+  margin-bottom:10px; 
+}
+.section-heading h2 { 
+  font-size:clamp(30px,4vw,42px); 
+  margin-bottom:12px; 
+}
+.section-heading p { 
+  color:#ddd; 
+  line-height:1.7; 
+}
+.btn { 
+  display:inline-block; 
+  background:var(--gold); 
+  color:#111; 
+  padding:13px 20px; 
+  border-radius:4px; 
+  text-decoration:none; 
+  font-weight:700; 
+  border:0; 
+  cursor:pointer; 
+}
+.btn:hover { 
+  background:var(--gold-dark); 
+}
+.site-footer { 
+  padding:25px 5%; 
+  text-align:center; 
+  color:#ddd; 
+  background:#0d0d0d; 
+  border-top:1px solid #333; 
+}
+
+.site-footer span { 
+  color:var(--gold); 
+}
+.cards { 
+  display:grid; 
+  grid-template-columns:repeat(3,minmax(0,1fr)); 
+  gap:24px; 
+  max-width:1150px; 
+  margin:auto; 
+}
+.card { 
+  background:var(--cream); 
+  color:#222; 
+  padding:25px; 
+  border-radius:8px; 
+  text-align:center; 
+  box-shadow:0 5px 18px rgba(0,0,0,.18); 
+}
+.card h3 { 
+  margin:12px 0; 
+}
+.card p { 
+  color:#555; 
+  line-height:1.6; 
+}
+.card-icon { 
+  font-size:34px; 
+  color:#b78300; 
+}
+@media (max-width:1050px) {
+  .site-header { 
+    flex-wrap:wrap; 
+  }
+  .navigation { 
+    gap:12px; 
+  }
+  .navigation a { 
+    font-size:11px; }
+
+}
+@media (max-width:760px) {
+  .site-header { 
+    min-height:80px; 
+    padding:12px 18px; 
+  }
+  .brand img { 
+    width:45px; 
+    height:45px; 
+  }
+  .brand-name strong {
+     font-size:24px; 
+    }
+  .brand-name span { 
+    font-size:16px; 
+  }
+  .brand-type { 
+    font-size:14px; 
+  }
+  .nav-button { 
+    display:block; 
+    font-size:28px; 
+    cursor:pointer; 
+    color:var(--gold); 
+  }
+  .navigation { 
+    display:none; 
+    flex-basis:100%; 
+    flex-direction:column; 
+    align-items:stretch; 
+    gap:0; 
+    padding-top:8px; }
+
+  .navigation a { 
+    padding:12px; 
+    font-size:13px; 
+  }
+  .navigation .nav-cta { 
+    text-align:center; 
+    margin-top:6px; 
+  }
+  .nav-toggle:checked ~ .navigation { 
+    display:flex; 
+  }
+  .cards { 
+    grid-template-columns:1fr; 
+  }
+  .section { 
+    padding:45px 20px; 
+  }
+}
+
+.menu-section { 
+  max-width:1250px; 
+  margin:0 auto 55px; 
+}
+.menu-section h2 { 
+  text-align:center; 
+  color:var(--gold); 
+  font-size:clamp(30px,4vw,42px); 
+  margin-bottom:25px; 
+}
+.menu-grid { 
+  display:grid; 
+  grid-template-columns:repeat(4,minmax(0,1fr)); 
+  gap:22px; 
+}
+.menu-item { 
+  overflow:hidden; 
+  border-radius:8px; 
+  background:var(--cream); 
+  color:#222; 
+  transition:transform .25s; 
+  box-shadow:0 5px 18px #0004; 
+}
+.menu-item:hover { 
+  transform:translateY(-5px); 
+}
+.menu-item img { 
+  width:100%; height:190px; 
+  object-fit:cover; 
+  display:block; 
+}
+.menu-item h3 { 
+  text-align:center; 
+  padding:17px 10px; 
+  font-size:18px; 
+}
+@media(max-width:950px) { 
+  .menu-grid { 
+    grid-template-columns:repeat(2,minmax(0,1fr)); 
+  } 
+}
+@media(max-width:500px) { 
+  .menu-grid { 
+    grid-template-columns:1fr; 
+  } 
+  .menu-item img { 
+    height:220px; 
+  } 
+}

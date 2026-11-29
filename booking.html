@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | AN Brother's Restaurant</title>
+    <link rel="stylesheet" href="booking.css">
+  </head>
+  <body>
+    <!-- Header -->
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="AN Brother's Restaurant home">
+    <!-- plate logo -->
+    <img src="./images/plate png.png" alt="AN Brother's Restaurant logo">
+    <!-- Brand Name -->
+    <span class="brand-name">
+      <strong>AN</strong>
+      <span>Brother's</span>
+    </span>
+    <span class="brand-type">Restaurant</span>
+  </a>
+  <!-- Toggle Navabar -->
+  <input class="nav-toggle" type="checkbox" id="nav-toggle">
+  <label class="nav-button" for="nav-toggle" aria-label="Toggle navigation">☰</label>
+  <!-- Navigations -->
+  <nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="menu.html">Menu</a>
+    <a href="pages.html">Pages</a>
+    <a href="contact.html">Contact</a>
+    <a class="nav-cta" href="booking.html">Book a Table</a>
+  </nav>
+</header>
+<!-- book a table page-banner -->
+<section class="page-banner">
+  <h1>Book a Table</h1>
+  <p>Home / Booking</p>
+</section>
+<main class="section booking-wrap">
+  <div class="section-heading">
+    <p class="eyebrow">Your table is waiting</p>
+    <h2>Make a Reservation</h2>
+    <p>Fill in the details below to practise a restaurant booking form.</p>
+  </div>
+<form class="booking-form" action="#" method="get">
+<div class="field">
+  <label for="guest-name">Your name</label>
+  <input id="guest-name" name="name" type="text" placeholder="Full name" required>
+</div>
+<div class="field">
+  <label for="guest-email">Email address</label>
+  <input id="guest-email" name="email" type="email" placeholder="name@example.com" required>
+</div>
+<div class="field">
+  <label for="date">Date</label>
+  <input id="date" name="date" type="date" required>
+</div>
+<div class="field">
+  <label for="time">Time</label>
+  <input id="time" name="time" type="time" required>
+</div>
+<div class="field">
+  <label for="people">Number of guests</label>
+  <select id="people" name="guests" required>
+    <option value="">Choose guests</option>
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+  </select>
+</div>
+<div class="field">
+  <label for="occasion">Occasion</label>
+  <select id="occasion" name="occasion">
+    <option>Regular dining</option>
+    <option>Birthday</option>
+    <option>Anniversary</option>
+    <option>Family gathering</option>
+    <option>Other</option>
+  </select>
+</div>
+<div class="field full">
+  <label for="requests">Special requests</label>
+  <textarea id="requests" name="requests" rows="4" placeholder="Any seating or food requests?"></textarea>
+</div>
+<button class="btn full" type="submit">Request Booking</button>
+<p class="form-note full">"Note: This is a front-end demo template. Form submissions are currently disabled."</p>
+</form>
+</main>
+<footer class="site-footer">© 2026 
+  <span>AN Brother's Restaurant</span>
+</footer>
+</body>
+</html>
